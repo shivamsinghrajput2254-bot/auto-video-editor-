@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #121728 0%, #090b10 48%, #07080c 100%);
+  color: #f1f5f9;
+  min-height: 100vh;
+}
+
+.studio-card {
+  background: rgba(15, 20, 32, 0.84);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+}
+
+.studio-input {
+  width: 100%;
+  background: rgba(9, 11, 16, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 10px;
+  padding: 9px 12px;
+  color: #f8fafc;
+  font-size: 13px;
+  outline: none;
+}
+
+.studio-input:focus {
+  border-color: #facc15;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #facc15, #f97316);
+  color: #09090b;
+  font-weight: 800;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 18px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: rgba(30, 41, 59, 0.8);
+  color: #e2e8f0;
+  font-weight: 600;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 10px;
+  padding: 9px 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: rgba(51, 65, 85, 0.85);
+}
